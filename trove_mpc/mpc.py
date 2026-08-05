@@ -63,7 +63,7 @@ class MPC:
         sun2earth = kete.spice.get_state("Earth", jd).pos
 
         # convert the MPCORB orbits table to kete State objects
-        objs = kete.mpc.table_to_states(orbit_catalog)
+        objs = kete.conversion.table_to_states(orbit_catalog)
 
         # Propagate the objects
         ### first use the a 2 body approximation
